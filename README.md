@@ -1,12 +1,12 @@
 <div align="center">
 
-# 👨‍💻 Daniel
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:172554,100:6D28D9&height=230&section=header&text=DANIEL&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=SOFTWARE%20DEVELOPMENT%20%7C%20LINUX%20%7C%20CYBERSECURITY&descSize=14&descAlignY=57" />
 
-### 💻 Software Developer | 🐧 Linux Enthusiast | 🛡️ Cybersecurity Researcher
+# 👨‍💻 sudoDainel-404
 
-Building practical software solutions through programming, automation, and continuous learning.
+### Software Developer | Linux Enthusiast | Cybersecurity Explorer
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sudoDainel-404)
+*Building tools. Exploring systems. Solving problems.*
 
 </div>
 
@@ -14,66 +14,105 @@ Building practical software solutions through programming, automation, and conti
 
 ## 👋 About Me
 
-I am a software developer passionate about software engineering, Linux systems, cybersecurity, and open-source technologies.
+I'm Daniel, a developer interested in software engineering, Linux systems, cybersecurity, and open-source technologies.
 
-My work focuses on developing practical tools, exploring system-level concepts, and improving problem-solving skills through hands-on projects.
+I enjoy building practical applications, developing automation tools, exploring system internals, and understanding how technology works beneath the surface.
 
-I value clean code, technical precision, continuous learning, and building software that addresses real-world challenges.
-
-## 🎯 Areas of Interest
+### 🎯 Areas of Interest
 
 - 💻 Software Development & Engineering
 - 🐧 Linux Systems & System Administration
-- 🛡️ Cybersecurity & OSINT
-- ⚙️ Automation & Scripting
+- 🛡️ Cybersecurity & Security Research
+- 🔎 Open-Source Intelligence (OSINT)
+- ⚙️ Automation & Python Development
 - 🧠 Data Structures & Algorithms
-- 🌐 Open-Source Technologies
 
-## 🛠️ Technical Skills
+---
 
-**Programming Languages**
+## 🛠️ Technology Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+<div align="center">
 
-**Tools & Platforms**
+### Programming Languages
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,cs" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,unity" />
+
+</div>
+
+---
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🔹 [Menu-Toolkit](https://github.com/sudoDainel-404/Menu-Toolkit) | Python-based toolkit |
-| 🔹 [PyOSINT](https://github.com/sudoDainel-404/PyOSINT) | Open-source intelligence project |
-| 🔹 [WebSecScan](https://github.com/sudoDainel-404/WebSecScan) | Web security scanning tool |
-| 🔹 [ZombieSurvival](https://github.com/sudoDainel-404/ZombieSurvival) | Software development project |
+<div align="center">
+
+<a href="https://github.com/sudoDainel-404/Menu-Toolkit">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=Menu-Toolkit&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/sudoDainel-404/PyOSINT">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=PyOSINT&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/sudoDainel-404/WebSecScan">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=WebSecScan&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/sudoDainel-404/ZombieSurvival">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=ZombieSurvival&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+### 🔹 Project Overview
+
+| Project | Description | Technology |
+| :--- | :--- | :---: |
+| [Menu-Toolkit](https://github.com/sudoDainel-404/Menu-Toolkit) | Collection of 39 network, system and security utilities | Python |
+| [PyOSINT](https://github.com/sudoDainel-404/PyOSINT) | Passive OSINT toolkit for public information gathering | Python |
+| [WebSecScan](https://github.com/sudoDainel-404/WebSecScan) | Non-destructive website security scanner | Python |
+| [ZombieSurvival](https://github.com/sudoDainel-404/ZombieSurvival) | 3D first-person survival game | C# / Unity |
+
+---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sudoDainel-404&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sudoDainel-404&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoDainel-404&layout=compact&theme=tokyonight&hide_border=true" width="42%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoDainel-404&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=sudoDainel-404&theme=tokyonight&hide_border=true" />
 
 </div>
 
-## 📚 Currently Focusing On
+---
 
-- 📌 Strengthening software engineering fundamentals.
-- 🔍 Exploring Linux architecture and system administration.
-- 🔐 Expanding cybersecurity knowledge.
-- ⚡ Developing reliable and maintainable applications.
-- 🌱 Improving problem-solving and algorithmic thinking.
+## 📚 Currently Exploring
 
-## 📫 Connect With Me
+- 🐧 Linux internals and system administration
+- 🔐 Cybersecurity concepts and defensive security
+- 🧠 Algorithms and problem-solving techniques
+- ⚙️ Software architecture and automation
+- 🌐 Open-source development
+
+---
+
+## 🤝 Let's Connect
+
+Interested in software development, Linux, cybersecurity, and open-source collaboration.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/sudoDainel-404)
+<a href="https://github.com/sudoDainel-404">
+<img src="https://img.shields.io/badge/GitHub-sudoDainel--404-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
@@ -81,10 +120,10 @@ I value clean code, technical precision, continuous learning, and building softw
 
 <div align="center">
 
-### ⚡ Engineering with purpose. Developing with precision.
+### ⚡ THINK. BUILD. EXPLORE. IMPROVE.
 
-`sudoDainel-404` | Code • Learn • Build • Repeat
+*Technology is not just about writing code. It's about understanding what code can achieve.*
 
-⭐ Thanks for visiting my profile!
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:080B16&height=120&section=footer" />
 
 </div>
