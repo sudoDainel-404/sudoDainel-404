@@ -8,6 +8,16 @@
 
 *Building tools. Exploring systems. Solving problems.*
 
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=sudoDainel-404&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS" />
+<a href="https://github.com/sudoDainel-404?tab=followers">
+<img src="https://img.shields.io/github/followers/sudoDainel-404?style=for-the-badge&logo=github&color=172554&label=FOLLOWERS" />
+</a>
+<a href="https://github.com/sudoDainel-404?tab=repositories">
+<img src="https://img.shields.io/github/stars/sudoDainel-404?style=for-the-badge&logo=github&color=6D28D9&label=TOTAL%20STARS" />
+</a>
+
 </div>
 
 ---
@@ -17,6 +27,8 @@
 I'm Daniel, a developer interested in software engineering, Linux systems, cybersecurity, and open-source technologies.
 
 I enjoy building practical applications, developing automation tools, exploring system internals, and understanding how technology works beneath the surface.
+
+My goal is to keep learning, improve my technical skills, and build useful projects.
 
 ### 🎯 Areas of Interest
 
@@ -50,19 +62,16 @@ I enjoy building practical applications, developing automation tools, exploring 
 <div align="center">
 
 <a href="https://github.com/sudoDainel-404/Menu-Toolkit">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=Menu-Toolkit&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=Menu-Toolkit&theme=tokyonight&hide_border=true" />
 </a>
-
 <a href="https://github.com/sudoDainel-404/PyOSINT">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=PyOSINT&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=PyOSINT&theme=tokyonight&hide_border=true" />
 </a>
-
 <a href="https://github.com/sudoDainel-404/WebSecScan">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=WebSecScan&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=WebSecScan&theme=tokyonight&hide_border=true" />
 </a>
-
 <a href="https://github.com/sudoDainel-404/ZombieSurvival">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=ZombieSurvival&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sudoDainel-404&repo=ZombieSurvival&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
@@ -86,7 +95,7 @@ I enjoy building practical applications, developing automation tools, exploring 
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoDainel-404&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=sudoDainel-404&theme=tokyonight&hide_border=true" />
 
@@ -105,8 +114,6 @@ I enjoy building practical applications, developing automation tools, exploring 
 ---
 
 ## 🤝 Let's Connect
-
-Interested in software development, Linux, cybersecurity, and open-source collaboration.
 
 <div align="center">
 
